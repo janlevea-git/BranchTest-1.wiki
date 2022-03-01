@@ -21,7 +21,7 @@ Esimerkkejä funktion käytöstä:
 sanoma = luo_sanoma([3000, 4000, 5000, 0], '<', '>', '|', 127)
 print(sanoma)
 
-sanoma = <3000|4000|5000|0|116>
+<3000|4000|5000|0|116>
 ```
 
 ## pura_sanoma -funktio
@@ -45,5 +45,5 @@ Esimerkki funktion käytöstä:
 purettu_sanoma = pura_sanoma(sanoma, '<', '>', '|', 127)
 print(purettu_sanoma)
 
-purettu_sanoma = [['3000', '4000', '5000', '0'], 0, 'Data OK']
+[['3000', '4000', '5000', '0'], 0, 'Data OK']
 ```
