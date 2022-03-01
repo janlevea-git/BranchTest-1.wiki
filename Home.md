@@ -36,6 +36,16 @@ pura_sanoma(sanoma, alkumerkki, loppumerkki, erotin, jakaja)
 * erotin: erikoismerkki, joka tulee mittaustulosten väliin
 * jakaja: kokonaisluku, jolla varmisteena toimiva jakojäännös lasketaan
 
+Funktio palauttaa arvolistan, virhekoodin ja virheilmoituksen
+
+| Koodi | Virheilmoitus | Syy |
+|---|---|---|
+0 | Data OK | Sanoma purettu onnistuneesti
+1 | Alkumerkki puuttuu | Viestiä ei ole luettu alusta asti
+2 | Loppumerkki puuttuu | Viestiä ei ole luettu loppuun asti
+3 | Sanoma ei sisällä tarvittavaa dataa, viestissä ainoastaan varmiste | Data, varmistussumma tai erotin puuttuu
+4 | Sanoma vahingoittunut, varmistussumma ei täsmää | Sanoman sisältö muuttunut siirron aikana
+
 Funktion toiminta:
 
 ![Vuokaavio funktion toiminnasta](https://github.com/janlevea-git/BranchTest-1/blob/development/docs/pictures/PuraSanomaFC.png)
