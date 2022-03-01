@@ -36,16 +36,14 @@ pura_sanoma(sanoma, alkumerkki, loppumerkki, erotin, jakaja)
 * erotin: erikoismerkki, joka tulee mittaustulosten väliin
 * jakaja: kokonaisluku, jolla varmisteena toimiva jakojäännös lasketaan
 
-Esimerkkejä funktion käytöstä:
+Funktion toiminta:
+
+![Vuokaavio funktion toiminnasta](https://github.com/janlevea-git/BranchTest-1/blob/development/docs/pictures/PuraSanomaFC.png)
+
+Esimerkki funktion käytöstä:
 ```python
 purettu_sanoma = pura_sanoma(sanoma, '<', '>', '|', 127)
 print(purettu_sanoma)
 
 purettu_sanoma = [['3000', '4000', '5000', '0'], 0, 'Data OK']
 ```
-
-Funktion toiminta:
-
-![Vuokaavio funktion toiminnasta](https://github.com/janlevea-git/BranchTest-1/blob/development/docs/pictures/PuraSanomaFC.png)
-
-Esimarkki funktion käytöstä
